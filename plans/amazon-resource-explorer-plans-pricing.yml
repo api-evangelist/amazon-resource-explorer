@@ -26,7 +26,7 @@ plans:
   overage: Dependent services such as AWS Config are billed separately; charges may apply for List or
     Describe API calls of called services
 x-canonical:
-  generated: '2026-11-20'
+  generated: '2026-12-04'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - metered
